@@ -1,0 +1,837 @@
+[
+ {
+  "slug": "python-full-stack-development",
+  "name": "Python Fullstack Development",
+  "short": "Python Full-Stack",
+  "duration": "6 months",
+  "weeks": 26,
+  "level": "Beginner friendly",
+  "summary": "Build complete web applications, from the database to the screen, using Python and modern web tools.",
+  "tile": "Python",
+  "registered": 42,
+  "modes": [
+   "Classroom",
+   "Live online",
+   "Weekend batch"
+  ],
+  "who_for": [
+   "Students and graduates who want a developer career",
+   "Working professionals switching to web development",
+   "Anyone who wants to build and launch their own web apps"
+  ],
+  "tools": [
+   "Python",
+   "Django",
+   "HTML5",
+   "CSS3",
+   "JavaScript",
+   "Bootstrap",
+   "CSS Grid",
+   "Tailwind CSS",
+   "React",
+   "PostgreSQL",
+   "Git",
+   "Docker"
+  ],
+  "roles": [
+   "Fullstack developer",
+   "backend developer",
+   "web developer"
+  ],
+  "modules": [
+   {
+    "title": "Python programming foundations",
+    "weeks": "Weeks 1–4",
+    "topics": [
+     "Python syntax, variables, data types and operators",
+     "Conditions, loops and functions",
+     "Lists, tuples, sets and dictionaries",
+     "Object-oriented programming: classes, inheritance, polymorphism",
+     "File handling, exceptions and modules",
+     "Virtual environments, pip, Git and GitHub"
+    ],
+    "project": "Command-line expense tracker"
+   },
+   {
+    "title": "Web foundations: HTML, CSS and JavaScript",
+    "weeks": "Weeks 5–8",
+    "topics": [
+     "Semantic HTML5, forms and accessibility",
+     "CSS3, Flexbox, CSS Grid layout and responsive design",
+     "Bootstrap 5 components and grid system",
+     "JavaScript ES6+: functions, arrays, objects, modules",
+     "DOM manipulation and events",
+     "Fetch API, promises and async/await",
+     "Browser dev tools and debugging"
+    ],
+    "project": "Responsive personal portfolio website"
+   },
+   {
+    "title": "Databases and SQL",
+    "weeks": "Weeks 9–10",
+    "topics": [
+     "Relational database design and normalisation",
+     "SQL: SELECT, JOIN, GROUP BY and subqueries",
+     "Indexes, transactions and constraints",
+     "PostgreSQL setup and administration",
+     "Introduction to NoSQL with MongoDB"
+    ],
+    "project": "Library management database"
+   },
+   {
+    "title": "Django web development",
+    "weeks": "Weeks 11–14",
+    "topics": [
+     "Django project structure and the MVT pattern",
+     "Models, migrations and the ORM",
+     "Views, URLs and templates",
+     "Forms, validation and file uploads",
+     "Authentication, sessions and permissions",
+     "Django admin, middleware and signals"
+    ],
+    "project": "Blog or online store with user accounts"
+   },
+   {
+    "title": "REST APIs",
+    "weeks": "Weeks 15–16",
+    "topics": [
+     "REST principles and HTTP methods",
+     "Django REST Framework: serializers, viewsets and routers",
+     "Token and JWT authentication",
+     "Pagination, filtering and throttling",
+     "API documentation with Swagger",
+     "Testing APIs with Postman; introduction to FastAPI"
+    ],
+    "project": "Task management REST API"
+   },
+   {
+    "title": "React front end",
+    "weeks": "Weeks 17–20",
+    "topics": [
+     "Components, props and state",
+     "Hooks: useState, useEffect and useContext",
+     "Routing with React Router",
+     "Forms and validation",
+     "State management with Redux Toolkit",
+     "Connecting React to Django APIs; styling with Tailwind CSS"
+    ],
+    "project": "Full-stack dashboard with user login"
+   },
+   {
+    "title": "Testing, DevOps and deployment",
+    "weeks": "Weeks 21–22",
+    "topics": [
+     "Unit and integration tests with pytest",
+     "Linux command line and shell basics",
+     "Docker and docker-compose",
+     "CI/CD with GitHub Actions",
+     "Deploying to a cloud platform (AWS or Render)",
+     "Environment configuration and web security basics: OWASP, CORS, CSRF"
+    ],
+    "project": "Containerised app deployed through a CI pipeline"
+   },
+   {
+    "title": "Capstone project and career preparation",
+    "weeks": "Weeks 23–26",
+    "topics": [
+     "Capstone: plan, build and present a complete full-stack product",
+     "Code reviews and Agile practice with mentors",
+     "Data structures and algorithms for interviews",
+     "Resume, LinkedIn and GitHub portfolio",
+     "Mock technical and HR interviews"
+    ],
+    "project": "Capstone presented to industry mentors"
+   }
+  ],
+  "extra_sections": [],
+  "faqs": []
+ },
+ {
+  "slug": "artificial-intelligence-machine-learning",
+  "name": "Artificial Intelligence and Machine Learning",
+  "short": "AI and Machine Learning",
+  "duration": "7 months",
+  "weeks": 30,
+  "level": "Basic Python needed",
+  "summary": "Understand how models learn, then train, evaluate and deploy your own machine learning systems.",
+  "tile": "AIML",
+  "registered": 58,
+  "modes": [
+   "Classroom",
+   "Live online",
+   "Weekend batch"
+  ],
+  "who_for": [
+   "Developers and analysts who already know basic Python",
+   "Graduates aiming for ML engineer or AI developer roles",
+   "Professionals who want to add generative AI skills"
+  ],
+  "tools": [
+   "Python",
+   "NumPy",
+   "Pandas",
+   "Jupyter",
+   "scikit-learn",
+   "TensorFlow",
+   "Keras",
+   "PyTorch",
+   "OpenCV",
+   "Hugging Face",
+   "FastAPI",
+   "Docker"
+  ],
+  "roles": [
+   "ML engineer",
+   "AI developer",
+   "NLP engineer"
+  ],
+  "modules": [
+   {
+    "title": "Python for AI and data handling",
+    "weeks": "Weeks 1–3",
+    "topics": [
+     "Python essentials for data work",
+     "NumPy arrays and vectorised operations",
+     "Data wrangling with Pandas",
+     "Visualisation with Matplotlib and Seaborn",
+     "Jupyter notebooks, Git and GitHub"
+    ],
+    "project": "Exploratory analysis of a real-world dataset"
+   },
+   {
+    "title": "Mathematics and statistics for ML",
+    "weeks": "Weeks 4–6",
+    "topics": [
+     "Linear algebra: vectors, matrices and eigenvalues",
+     "Calculus: derivatives, gradients and the chain rule",
+     "Probability and common distributions",
+     "Descriptive and inferential statistics",
+     "Optimisation and gradient descent"
+    ],
+    "project": "Linear regression built from scratch with NumPy"
+   },
+   {
+    "title": "Supervised learning",
+    "weeks": "Weeks 7–10",
+    "topics": [
+     "Linear and logistic regression",
+     "KNN, decision trees and random forests",
+     "Support vector machines and gradient boosting (XGBoost)",
+     "Feature engineering and feature selection",
+     "Bias, variance and regularisation",
+     "Model evaluation: cross-validation, precision, recall, ROC-AUC"
+    ],
+    "project": "Customer churn or house price prediction"
+   },
+   {
+    "title": "Unsupervised learning and model tuning",
+    "weeks": "Weeks 11–12",
+    "topics": [
+     "K-means, hierarchical and DBSCAN clustering",
+     "Dimensionality reduction: PCA and t-SNE",
+     "Anomaly detection",
+     "Recommendation system basics",
+     "Pipelines and hyperparameter tuning with GridSearch and Optuna"
+    ],
+    "project": "Customer segmentation and product recommender"
+   },
+   {
+    "title": "Deep learning",
+    "weeks": "Weeks 13–16",
+    "topics": [
+     "Neural networks, activation functions and backpropagation",
+     "Optimisers, dropout and batch normalisation",
+     "TensorFlow and Keras workflow",
+     "PyTorch tensors, autograd and training loops",
+     "Convolutional neural networks (CNNs)",
+     "Transfer learning with pretrained models"
+    ],
+    "project": "Image classifier with transfer learning"
+   },
+   {
+    "title": "Computer vision",
+    "weeks": "Weeks 17–19",
+    "topics": [
+     "Image processing with OpenCV",
+     "Data augmentation techniques",
+     "Object detection with YOLO",
+     "Image segmentation basics",
+     "Face detection and recognition"
+    ],
+    "project": "Real-time object detection application"
+   },
+   {
+    "title": "Natural language processing and transformers",
+    "weeks": "Weeks 20–22",
+    "topics": [
+     "Text cleaning, tokenisation and TF-IDF",
+     "Word embeddings: Word2Vec and GloVe",
+     "RNNs and LSTMs",
+     "Attention and the transformer architecture",
+     "Hugging Face Transformers and fine-tuning BERT",
+     "Sentiment analysis and named entity recognition"
+    ],
+    "project": "Sentiment analysis tool for product reviews"
+   },
+   {
+    "title": "Generative AI and large language models",
+    "weeks": "Weeks 23–25",
+    "topics": [
+     "How large language models work",
+     "Prompt engineering techniques",
+     "Working with LLM APIs and open-source models",
+     "Retrieval-augmented generation (RAG) with vector databases",
+     "LangChain and AI agents",
+     "Fine-tuning with LoRA; responsible and ethical AI"
+    ],
+    "project": "Document question-answering assistant using RAG"
+   },
+   {
+    "title": "MLOps and deployment",
+    "weeks": "Weeks 26–27",
+    "topics": [
+     "Serving models with FastAPI",
+     "Docker for ML applications",
+     "Experiment tracking with MLflow",
+     "CI/CD for machine learning",
+     "Cloud deployment on AWS or Azure",
+     "Monitoring and data drift"
+    ],
+    "project": "Deployed machine learning API with monitoring"
+   },
+   {
+    "title": "Capstone project and career preparation",
+    "weeks": "Weeks 28–30",
+    "topics": [
+     "Capstone: define, build and deploy an end-to-end AI product",
+     "Code reviews and mentor feedback",
+     "Interview preparation: ML theory and coding rounds",
+     "Resume, GitHub and Kaggle portfolio",
+     "Mock technical and HR interviews"
+    ],
+    "project": "Capstone presented to industry mentors"
+   }
+  ],
+  "extra_sections": [],
+  "faqs": []
+ },
+ {
+  "slug": "data-science",
+  "name": "Data Science",
+  "short": "Data Science",
+  "duration": "6 months",
+  "weeks": 26,
+  "level": "Beginner friendly",
+  "summary": "Turn raw data into decisions: clean it, analyse it, model it and present it clearly.",
+  "tile": "DSIC",
+  "registered": 51,
+  "modes": [
+   "Classroom",
+   "Live online",
+   "Weekend batch"
+  ],
+  "who_for": [
+   "Graduates and freshers targeting data analyst roles",
+   "Excel users ready to move to Python and SQL",
+   "Professionals who want to make data-driven decisions"
+  ],
+  "tools": [
+   "Python",
+   "NumPy",
+   "Pandas",
+   "Jupyter",
+   "SQL",
+   "Excel",
+   "Power BI",
+   "Tableau",
+   "Matplotlib",
+   "scikit-learn",
+   "Git"
+  ],
+  "roles": [
+   "Data analyst",
+   "data scientist",
+   "BI analyst"
+  ],
+  "modules": [
+   {
+    "title": "Python and data basics",
+    "weeks": "Weeks 1–3",
+    "topics": [
+     "Python essentials for data work",
+     "NumPy arrays and Pandas DataFrames",
+     "Reading CSV, Excel, JSON and web APIs",
+     "Jupyter notebooks, Git and GitHub"
+    ],
+    "project": "Cleaning a messy sales dataset"
+   },
+   {
+    "title": "SQL and databases",
+    "weeks": "Weeks 4–6",
+    "topics": [
+     "SELECT, filtering and aggregation",
+     "JOINs and subqueries",
+     "Window functions and CTEs",
+     "Database design and normalisation",
+     "Working with MySQL and PostgreSQL"
+    ],
+    "project": "SQL analysis of an e-commerce database"
+   },
+   {
+    "title": "Statistics for data science",
+    "weeks": "Weeks 7–9",
+    "topics": [
+     "Descriptive statistics and probability",
+     "Distributions, sampling and the central limit theorem",
+     "Hypothesis testing and p-values",
+     "Confidence intervals and correlation",
+     "A/B testing"
+    ],
+    "project": "A/B test analysis report"
+   },
+   {
+    "title": "Data visualisation and storytelling",
+    "weeks": "Weeks 10–12",
+    "topics": [
+     "Matplotlib, Seaborn and Plotly",
+     "Excel dashboards and pivot tables",
+     "Power BI and DAX basics",
+     "Tableau dashboards",
+     "Presenting insights to business teams"
+    ],
+    "project": "Interactive business dashboard"
+   },
+   {
+    "title": "EDA and feature engineering",
+    "weeks": "Weeks 13–14",
+    "topics": [
+     "Exploratory data analysis workflow",
+     "Missing values and outliers",
+     "Encoding and scaling",
+     "Creating new features",
+     "Reusable data pipelines"
+    ],
+    "project": "EDA report on a public dataset"
+   },
+   {
+    "title": "Machine learning for data scientists",
+    "weeks": "Weeks 15–19",
+    "topics": [
+     "Regression and classification",
+     "Decision trees and ensemble methods",
+     "Clustering and segmentation",
+     "Model evaluation and tuning with scikit-learn",
+     "Time series forecasting basics"
+    ],
+    "project": "Sales forecasting and churn model"
+   },
+   {
+    "title": "Big data and deployment",
+    "weeks": "Weeks 20–22",
+    "topics": [
+     "Introduction to Spark and PySpark",
+     "ETL pipelines",
+     "Streamlit data apps",
+     "Cloud data basics on AWS or BigQuery",
+     "Packaging and sharing models"
+    ],
+    "project": "Deployed Streamlit data application"
+   },
+   {
+    "title": "Capstone project and career preparation",
+    "weeks": "Weeks 23–26",
+    "topics": [
+     "End-to-end capstone on a real business problem",
+     "Case study and SQL interview practice",
+     "Resume, GitHub and Kaggle portfolio",
+     "Mock technical and HR interviews"
+    ],
+    "project": "Capstone presented to industry mentors"
+   }
+  ],
+  "extra_sections": [],
+  "faqs": []
+ },
+ {
+  "slug": "cyber-security",
+  "name": "Cyber Security",
+  "short": "Cyber Security",
+  "duration": "6 months",
+  "weeks": 26,
+  "level": "Basic networking helps",
+  "summary": "Learn to find weaknesses and protect systems, networks and applications in realistic lab environments.",
+  "tile": "CYIC",
+  "registered": 36,
+  "modes": [
+   "Classroom",
+   "Live online",
+   "Weekend batch"
+  ],
+  "who_for": [
+   "Students and IT staff starting a security career",
+   "Network and system administrators moving into security",
+   "Anyone preparing for CEH or Security+ exams"
+  ],
+  "tools": [
+   "Kali Linux",
+   "Linux",
+   "Wireshark",
+   "Nmap",
+   "Burp Suite",
+   "Metasploit",
+   "Splunk",
+   "OWASP",
+   "Python",
+   "Docker"
+  ],
+  "roles": [
+   "Security analyst",
+   "penetration tester",
+   "SOC analyst"
+  ],
+  "modules": [
+   {
+    "title": "Networking and operating system fundamentals",
+    "weeks": "Weeks 1–3",
+    "topics": [
+     "OSI and TCP/IP models",
+     "IP addressing, DNS, DHCP and routing",
+     "Linux command line and permissions",
+     "Windows internals and Active Directory basics",
+     "Setting up virtual labs"
+    ],
+    "project": "Secure home-lab network design"
+   },
+   {
+    "title": "Security fundamentals",
+    "weeks": "Weeks 4–5",
+    "topics": [
+     "CIA triad, threats, vulnerabilities and risk",
+     "Cryptography, hashing and PKI",
+     "Identity, access control and MFA",
+     "Frameworks: NIST and ISO 27001"
+    ],
+    "project": "Risk assessment of a small business"
+   },
+   {
+    "title": "Ethical hacking and reconnaissance",
+    "weeks": "Weeks 6–9",
+    "topics": [
+     "Footprinting and OSINT",
+     "Scanning and enumeration with Nmap",
+     "Vulnerability assessment with Nessus and OpenVAS",
+     "Exploitation with Metasploit",
+     "Password attacks and social engineering"
+    ],
+    "project": "Full penetration test of a lab network"
+   },
+   {
+    "title": "Web application security",
+    "weeks": "Weeks 10–12",
+    "topics": [
+     "OWASP Top 10",
+     "SQL injection, XSS and CSRF",
+     "Testing with Burp Suite",
+     "Authentication, session and API security",
+     "Secure coding practices"
+    ],
+    "project": "Vulnerability report on a deliberately vulnerable web app"
+   },
+   {
+    "title": "Network defence and monitoring",
+    "weeks": "Weeks 13–15",
+    "topics": [
+     "Firewalls, IDS and IPS",
+     "VPNs and network segmentation",
+     "Packet analysis with Wireshark",
+     "SIEM and log analysis with Splunk",
+     "Threat hunting basics"
+    ],
+    "project": "SOC monitoring lab with alert triage"
+   },
+   {
+    "title": "Cloud and endpoint security",
+    "weeks": "Weeks 16–18",
+    "topics": [
+     "AWS and Azure security basics",
+     "Endpoint protection and EDR",
+     "Malware analysis basics",
+     "System hardening and patch management",
+     "Container security with Docker"
+    ],
+    "project": "Hardened cloud server and containers"
+   },
+   {
+    "title": "Incident response, forensics and compliance",
+    "weeks": "Weeks 19–22",
+    "topics": [
+     "Incident response lifecycle",
+     "Digital forensics fundamentals",
+     "Security automation with Python",
+     "Audits and compliance: ISO 27001, PCI DSS, GDPR",
+     "Writing professional security reports"
+    ],
+    "project": "Incident response simulation and forensic report"
+   },
+   {
+    "title": "Capstone and certification preparation",
+    "weeks": "Weeks 23–26",
+    "topics": [
+     "Red team and blue team capstone exercise",
+     "CEH and Security+ exam preparation",
+     "Resume and portfolio of lab reports",
+     "Mock technical and HR interviews"
+    ],
+    "project": "Capstone presented to industry mentors"
+   }
+  ],
+  "extra_sections": [],
+  "faqs": []
+ },
+ {
+  "slug": "ui-ux-designing",
+  "name": "UI/UX Designing",
+  "short": "UI/UX Design",
+  "duration": "4 months",
+  "weeks": 18,
+  "level": "No design background needed",
+  "summary": "Research users, design clear interfaces and test prototypes until they are easy to use.",
+  "tile": "UXIC",
+  "registered": 24,
+  "modes": [
+   "Classroom",
+   "Live online",
+   "Weekend batch"
+  ],
+  "who_for": [
+   "Beginners with no design background",
+   "Developers and marketers who want design skills",
+   "Career changers building a design portfolio"
+  ],
+  "tools": [
+   "Figma",
+   "FigJam",
+   "Adobe XD",
+   "Photoshop",
+   "Illustrator",
+   "Miro",
+   "Maze",
+   "Notion",
+   "Canva",
+   "HTML5",
+   "CSS3"
+  ],
+  "roles": [
+   "UI designer",
+   "UX designer",
+   "product designer"
+  ],
+  "modules": [
+   {
+    "title": "Design thinking and UX foundations",
+    "weeks": "Weeks 1–2",
+    "topics": [
+     "Design thinking process",
+     "UX versus UI and the product team",
+     "Personas and empathy maps",
+     "Problem statements",
+     "Competitor analysis"
+    ],
+    "project": "UX case study brief"
+   },
+   {
+    "title": "User research",
+    "weeks": "Weeks 3–4",
+    "topics": [
+     "User interviews and surveys",
+     "Affinity mapping and insights",
+     "User journeys",
+     "Information architecture and card sorting"
+    ],
+    "project": "Research report with personas"
+   },
+   {
+    "title": "Wireframing and interaction design",
+    "weeks": "Weeks 5–7",
+    "topics": [
+     "Sketching and low-fidelity wireframes",
+     "Wireframes in Figma",
+     "User flows and navigation patterns",
+     "Microinteractions",
+     "Accessibility and WCAG basics"
+    ],
+    "project": "Wireframes for a mobile app"
+   },
+   {
+    "title": "Visual and UI design",
+    "weeks": "Weeks 8–10",
+    "topics": [
+     "Colour theory and typography",
+     "Grids, layout and spacing",
+     "Components and design systems",
+     "Figma auto layout and variants",
+     "Responsive design with HTML5 and CSS3 basics"
+    ],
+    "project": "Design system and high-fidelity screens"
+   },
+   {
+    "title": "Prototyping and usability testing",
+    "weeks": "Weeks 11–13",
+    "topics": [
+     "Interactive prototypes in Figma and Adobe XD",
+     "Moderated usability testing",
+     "Unmoderated testing with Maze",
+     "Iterating on feedback"
+    ],
+    "project": "Tested clickable prototype"
+   },
+   {
+    "title": "Tools and developer handoff",
+    "weeks": "Weeks 14–15",
+    "topics": [
+     "Photoshop and Illustrator for assets",
+     "Collaboration with Miro and FigJam",
+     "Specs and developer handoff",
+     "Documentation in Notion and Agile teamwork"
+    ],
+    "project": "Handoff-ready design file"
+   },
+   {
+    "title": "Portfolio and career preparation",
+    "weeks": "Weeks 16–18",
+    "topics": [
+     "Writing three case studies",
+     "Building your portfolio website",
+     "Design critique and presentation skills",
+     "Design challenge and interview practice"
+    ],
+    "project": "Live portfolio with three case studies"
+   }
+  ],
+  "extra_sections": [],
+  "faqs": []
+ },
+ {
+  "slug": "digital-marketing",
+  "name": "Digital Marketing",
+  "short": "Digital Marketing",
+  "duration": "4 months",
+  "weeks": 18,
+  "level": "No prior experience needed",
+  "summary": "Plan, run and measure campaigns that bring in real customers across search, social and email.",
+  "tile": "DMIC",
+  "registered": 29,
+  "modes": [
+   "Classroom",
+   "Live online",
+   "Weekend batch"
+  ],
+  "who_for": [
+   "Students and freshers starting in marketing",
+   "Business owners who want to run their own campaigns",
+   "Professionals moving into performance marketing"
+  ],
+  "tools": [
+   "Google Ads",
+   "Meta Ads",
+   "GA4",
+   "Search Console",
+   "SEMrush",
+   "Mailchimp",
+   "HubSpot",
+   "WordPress",
+   "Canva",
+   "YouTube",
+   "LinkedIn"
+  ],
+  "roles": [
+   "Digital marketer",
+   "SEO specialist",
+   "performance marketer"
+  ],
+  "modules": [
+   {
+    "title": "Digital marketing foundations",
+    "weeks": "Weeks 1–2",
+    "topics": [
+     "Marketing funnel and customer journey",
+     "Buyer personas and positioning",
+     "Overview of digital channels",
+     "Goals and KPIs",
+     "Creating visuals with Canva"
+    ],
+    "project": "Marketing plan for a small business"
+   },
+   {
+    "title": "Search engine optimisation",
+    "weeks": "Weeks 3–5",
+    "topics": [
+     "Keyword research with SEMrush",
+     "On-page and technical SEO",
+     "Link building and local SEO",
+     "Tracking with Google Search Console"
+    ],
+    "project": "SEO audit and action plan for a website"
+   },
+   {
+    "title": "Content and social media marketing",
+    "weeks": "Weeks 6–8",
+    "topics": [
+     "Content strategy and calendars",
+     "Copywriting for ads and posts",
+     "Instagram, LinkedIn and YouTube marketing",
+     "Community management and influencer marketing"
+    ],
+    "project": "30-day content calendar with creatives"
+   },
+   {
+    "title": "Paid advertising",
+    "weeks": "Weeks 9–11",
+    "topics": [
+     "Google Search, Display and YouTube ads",
+     "Meta Ads for Facebook and Instagram",
+     "LinkedIn Ads",
+     "Budgeting, bidding and remarketing",
+     "Conversion tracking"
+    ],
+    "project": "Live ad campaign with a real budget"
+   },
+   {
+    "title": "Email, automation and CRM",
+    "weeks": "Weeks 12–13",
+    "topics": [
+     "Email marketing with Mailchimp",
+     "List building and segmentation",
+     "Automation workflows",
+     "HubSpot CRM and lead nurturing",
+     "WhatsApp marketing"
+    ],
+    "project": "Automated email nurture sequence"
+   },
+   {
+    "title": "Websites, analytics and conversion optimisation",
+    "weeks": "Weeks 14–15",
+    "topics": [
+     "Building a lead-generation site with WordPress",
+     "Landing pages and A/B testing",
+     "Google Analytics 4 and Tag Manager",
+     "Reporting dashboards in Looker Studio"
+    ],
+    "project": "Landing page with analytics dashboard"
+   },
+   {
+    "title": "Capstone and career preparation",
+    "weeks": "Weeks 16–18",
+    "topics": [
+     "Plan and run a full multi-channel campaign",
+     "Google Ads and Meta Blueprint exam preparation",
+     "Freelancing and agency basics",
+     "Resume, portfolio and mock interviews"
+    ],
+    "project": "Campaign results presented to mentors"
+   }
+  ],
+  "extra_sections": [],
+  "faqs": []
+ }
+]
